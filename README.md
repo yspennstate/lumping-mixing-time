@@ -26,7 +26,7 @@ this is open.
 
 ## Files
 
-- `lumping.pdf`, `lumping.tex`, `tail.tex`, `notation.tex`, `bib_main.tex`, `bib_own.tex`: the paper.
+- [`lumping.pdf`](lumping.pdf), `lumping.tex`, `tail.tex`, `notation.tex`, `bib_main.tex`, `bib_own.tex`: the paper.
 - `code/merge_and_comb_checks.py`: exact rational checks of the formula for the lumped hitting-time matrix and of
   the two-state bound on 850 lumpings of 100 random networks, of the closed forms for the comb (N up to 3,
   t from 2 to 1000), and the table of bounds on K(n) (`python code/merge_and_comb_checks.py`; standard library only).
